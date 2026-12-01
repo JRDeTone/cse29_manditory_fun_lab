@@ -6,7 +6,9 @@
 100% { transform: rotate(360deg); }
 }
 .spin-continuously {
+display: inline-block;
 animation: spin 4s linear infinite;
 }
 </style>
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW6hPLKqsK1GAt-pm4haSuomfG5YPb98grYkReauA7jw&s=10" alt="Spinning image" class="spin-continuously" width="150">
+
+<img src="https://gstatic.com](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW6hPLKqsK1GAt-pm4haSuomfG5YPb98grYkReauA7jw&s=10" alt="Spinning image" class="spin-continuously" width="150">
