@@ -12,6 +12,7 @@
 }
 .spin-continuously {
   display: inline-block;
+  margin-top: 60px;
   animation: spin 4s linear infinite;
 }
 </style>
