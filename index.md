@@ -17,4 +17,4 @@
 }
 </style>
 
-<img src="https://cdn.costumewall.com/wp-content/uploads/2018/09/ongo-gablogian.webp" alt="Spinning image" class="spin-continuously" width="150">
+<img src="https://cdn.costumewall.com/wp-content/uploads/2018/09/ongo-gablogian.webp" alt="Spinning image" class="spin-continuously" width="300">
